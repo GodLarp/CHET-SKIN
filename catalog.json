@@ -1,0 +1,18 @@
+[
+  {
+    "hero": "Chou",
+    "name": "Thunderfist",
+    "role": "Fighter",
+    "tier": "Epic",
+    "featured": true,
+    "pub": true
+  },
+  {
+    "hero": "Miya",
+    "name": "Moon Priestess",
+    "role": "Marksman",
+    "tier": "Legend",
+    "featured": true,
+    "pub": true
+  }
+]

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <title>CHET SKIN MANAGER</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">C</span><span>CHET <b>SKIN MANAGER</b><small>MLBB SKIN LIBRARY</small></span></a>
+  <nav><a class="active" href="#home">Home</a><a href="#catalog">Skins</a><a href="#featured">Featured</a></nav>
+  <div class="top-actions"><button id="themeBtn" class="icon-btn" aria-label="Toggle theme">☼</button><button id="adminBtn" class="admin-btn">Admin</button></div>
+</header>
+<main id="home">
+  <section class="hero">
+    <div class="hero-copy"><p class="eyebrow">THE COMMUNITY SKIN HUB</p><h1>YOUR HERO.<br><span>YOUR STYLE.</span></h1><p class="sub">Explore the collection, save your favorites, and find available skin downloads in one place.</p><a class="primary-btn" href="#catalog">Explore skins <span>↗</span></a></div>
+    <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-emblem">CHET<span>✦</span></div><div class="floating-tag">SKIN<br>COLLECTION</div></div>
+    <div class="hero-stats"><div><b id="heroCount">0</b><span>HEROES</span></div><div><b id="skinCount">0</b><span>SKINS</span></div><div><b id="availableCount">0</b><span>AVAILABLE</span></div></div>
+  </section>
+  <section id="featured" class="featured-section">
+    <div class="section-heading"><div><p class="eyebrow">HAND-PICKED</p><h2>Featured skins</h2></div><div class="carousel-controls"><button id="prevFeature">←</button><button id="nextFeature">→</button></div></div>
+    <div id="featuredList" class="featured-grid"></div>
+  </section>
+  <section id="catalog" class="catalog-section">
+    <div class="section-heading"><div><p class="eyebrow">BROWSE COLLECTION</p><h2>Skin catalog</h2></div><span class="muted" id="resultLabel"></span></div>
+    <div class="toolbar"><input id="searchInput" type="search" placeholder="Search heroes or skins…"><select id="roleFilter"><option value="">All roles</option><option>Tank</option><option>Fighter</option><option>Assassin</option><option>Mage</option><option>Marksman</option><option>Support</option></select><select id="tierFilter"><option value="">All tiers</option><option>Basic</option><option>Elite</option><option>Special</option><option>Epic</option><option>Legend</option><option>Collector</option></select><button id="favoritesBtn" class="filter-btn">☆ Favorites</button></div>
+    <div id="skinGrid" class="skin-grid"></div>
+    <button id="loadMore" class="load-more">Load more</button>
+  </section>
+</main>
+<footer><span>© <span id="year"></span> CHET SKIN MANAGER</span><span>Fan-made catalog · Not affiliated with Moonton</span></footer>
+<dialog id="skinDialog"><button class="close-dialog" data-close>×</button><div id="dialogContent"></div></dialog>
+<dialog id="adminDialog"><button class="close-dialog" data-close>×</button><p class="eyebrow">LOCAL DEMO CONTROLS</p><h2>Manage catalog</h2><p class="muted">This starter version saves changes in this browser only. Add a secure backend before publishing shared admin controls.</p><form id="skinForm"><label>Hero<input name="hero" required placeholder="e.g. Chou"></label><label>Skin name<input name="name" required placeholder="e.g. Thunderfist"></label><label>Role<select name="role"><option>Fighter</option><option>Tank</option><option>Assassin</option><option>Mage</option><option>Marksman</option><option>Support</option></select></label><label>Tier<select name="tier"><option>Basic</option><option>Elite</option><option>Special</option><option>Epic</option><option>Legend</option><option>Collector</option></select></label><label>Image URL<input name="image" placeholder="https://…"></label><label>ZIP download URL<input name="zip" placeholder="https://…"></label><label>3105 patch URL<input name="patch" placeholder="https://…"></label><label class="check"><input type="checkbox" name="featured"> Featured</label><label class="check"><input type="checkbox" name="pub" checked> Published / available</label><button class="primary-btn" type="submit">Add skin</button></form><div id="adminList"></div></dialog>
+<script src="assets/main.js"></script>
+</body></html>
